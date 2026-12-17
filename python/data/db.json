@@ -1,0 +1,178 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "name": "Студия Super Games",
+      "contact": "Иванов П.",
+      "email": "super@games.example"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "full_name": "Солис А.В.",
+      "role": "продюсер"
+    },
+    {
+      "id": 2,
+      "full_name": "Скаво Д.С.",
+      "role": "звукорежиссёр"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "producer_id": 1,
+      "game_title": "Quis sum?",
+      "request_date": "2026-10-01",
+      "deadline": "2026-11-25",
+      "budget": 150000.0,
+      "status": "in_progress"
+    },
+    {
+      "id": 2,
+      "customer_id": 1,
+      "producer_id": 1,
+      "game_title": "Vampires",
+      "request_date": "2026-10-20",
+      "deadline": "2026-12-15",
+      "budget": 90000.0,
+      "status": "new"
+    }
+  ],
+  "characters": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "name": "Главный герой",
+      "description": "Низкий хриплый голос"
+    },
+    {
+      "id": 2,
+      "order_id": 1,
+      "name": "Ассистент",
+      "description": "Ровный синтетический голос"
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "name": "Неизвестная",
+      "description": "Молодой холодный голос"
+    }
+  ],
+  "lines": [
+    {
+      "id": 1,
+      "character_id": 1,
+      "text": "Реплика №1",
+      "timecode": "00:00:05",
+      "status": "accepted"
+    },
+    {
+      "id": 2,
+      "character_id": 1,
+      "text": "Реплика №2",
+      "timecode": "00:00:10",
+      "status": "accepted"
+    },
+    {
+      "id": 3,
+      "character_id": 1,
+      "text": "Реплика №3",
+      "timecode": "00:00:15",
+      "status": "recorded"
+    },
+    {
+      "id": 4,
+      "character_id": 1,
+      "text": "Реплика №4",
+      "timecode": "00:00:20",
+      "status": "revision"
+    },
+    {
+      "id": 5,
+      "character_id": 2,
+      "text": "Реплика №5",
+      "timecode": "00:00:25",
+      "status": "new"
+    },
+    {
+      "id": 6,
+      "character_id": 2,
+      "text": "Реплика №6",
+      "timecode": "00:00:30",
+      "status": "new"
+    },
+    {
+      "id": 7,
+      "character_id": 3,
+      "text": "Реплика №7",
+      "timecode": "00:01:10",
+      "status": "new"
+    }
+  ],
+  "actors": [
+    {
+      "id": 1,
+      "full_name": "Кожинова Е.А.",
+      "gender": "Ж",
+      "voice_age": "20-30",
+      "rate": 450.0,
+      "contact": "+7 900 000-00-01"
+    },
+    {
+      "id": 2,
+      "full_name": "Шаталов Е.М.",
+      "gender": "М",
+      "voice_age": "35-45",
+      "rate": 400.0,
+      "contact": "+7 900 000-00-02"
+    }
+  ],
+  "assignments": [
+    {
+      "id": 1,
+      "character_id": 1,
+      "actor_id": 1,
+      "start_date": "2026-10-05",
+      "end_date": "2026-10-15",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "character_id": 2,
+      "actor_id": 2,
+      "start_date": "2026-10-05",
+      "end_date": "2026-10-15",
+      "status": "active"
+    }
+  ],
+  "audio_files": [
+    {
+      "id": 1,
+      "line_id": 1,
+      "actor_id": 1,
+      "path": "audio/lost_signal/line1_v1.wav",
+      "version": 1,
+      "created": "2026-10-06"
+    },
+    {
+      "id": 2,
+      "line_id": 3,
+      "actor_id": 1,
+      "path": "audio/lost_signal/line3_v1.wav",
+      "version": 1,
+      "created": "2026-10-07"
+    }
+  ],
+  "revisions": [
+    {
+      "id": 1,
+      "line_id": 4,
+      "comment": "Слишком тихо, перезаписать",
+      "created": "2026-10-09",
+      "status": "open"
+    }
+  ]
+}
